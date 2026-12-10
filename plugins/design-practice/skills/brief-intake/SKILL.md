@@ -1,6 +1,6 @@
 ---
 name: brief-intake
-description: Turn raw client material, a brief, a transcript, a slide deck, an email thread, into one structured project file with problem, metric, users, constraints, ranked assumptions and open questions. Use at the very start of any engagement, before any design work, and re-run when scope changes materially.
+description: Turn raw client material, a brief, a transcript, a slide deck, an email thread, into one structured project file with problem, metric, users, constraints, ranked assumptions and open questions. Use at the very start of any engagement, before any design work, and re-run when scope changes materially. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Brief intake

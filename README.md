@@ -31,7 +31,7 @@ On Claude Code 2.1.275 or later, one line per plugin also works: `/plugin instal
 
 ## Anatomy of a skill
 
-Every skill has the same parts in the same order, so a second person gets comparable output:
+The `design-practice` skills share one shape, so a second person gets comparable output. Not every skill uses every heading, and the `brand-systems` skills are shorter and numbered by step:
 
 ```
 ---

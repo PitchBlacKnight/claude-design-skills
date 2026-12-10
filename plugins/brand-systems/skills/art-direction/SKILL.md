@@ -50,6 +50,6 @@ Render at 1440, 768 and 375 and look at it. Ask the stranger test: if the name w
 
 ## 9. Finish
 1. Critique, then polish.
-2. Accessibility: WCAG 2.2 AA contrast, visible focus, 24px targets, a full keyboard path.
+2. Accessibility: WCAG 2.2 AA contrast, visible focus, targets of 44px for touch (24px is the floor on desktop), a full keyboard path.
 3. States: empty, loading, error, partial, success, disabled, stressed with real content.
 4. Log decisions in `DECISIONS.md`: the problem, options rejected and why, what was tested, what shipped.

@@ -1,6 +1,6 @@
 ---
 name: critique
-description: Argue against a design before the team or the client sees it, find the weakest decision, the unexamined assumption and the state that was skipped. Use before every internal review, and whenever work feels finished, which is when it is most dangerous.
+description: Argue against a design before the team or the client sees it, find the weakest decision, the unexamined assumption and the state that was skipped. Use before every internal review, and whenever work feels finished, which is when it is most dangerous. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Critique

@@ -1,6 +1,6 @@
 ---
 name: flow-map
-description: Produce annotated flow diagrams and a complete state matrix for every screen in a flow, including empty, loading, partial, error, permission-denied and offline. Use before high-fidelity design, and whenever an engineer needs something they can estimate from.
+description: Produce annotated flow diagrams and a complete state matrix for every screen in a flow, including empty, loading, partial, error, permission-denied and offline. Use before high-fidelity design, and whenever an engineer needs something they can estimate from. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Flow map
@@ -20,8 +20,7 @@ a decision an engineer makes alone, late, without context.
    `reference/state-checklist.md` and mark each state: designed, not applicable
    (with a reason), or outstanding. "Not applicable" always needs a reason.
 5. **Content model pass.** What data each screen needs, where it comes from, what
-   happens when it is late, partial or absent. This is where `Back, to the data`
-   mapping lands.
+   happens when it is late, partial or absent. This is where the data mapping lands.
 6. **Feasibility check.** Walk the flow with an engineer before it goes to hi-fi.
    Structural objections are free here and expensive later.
 

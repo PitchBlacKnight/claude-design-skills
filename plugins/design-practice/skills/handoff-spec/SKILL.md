@@ -1,6 +1,6 @@
 ---
 name: handoff-spec
-description: Assemble the developer handoff package, token export, component state matrix, annotated flows written as rules, accessibility spec and a design QA checklist. Use at the end of a design phase, whenever engineering is about to build, and to update the spec when reality disagrees with it.
+description: Assemble the developer handoff package, token export, component state matrix, annotated flows written as rules, accessibility spec and a design QA checklist. Use at the end of a design phase, whenever engineering is about to build, and to update the spec when reality disagrees with it. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Handoff spec

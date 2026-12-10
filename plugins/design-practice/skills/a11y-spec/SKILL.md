@@ -1,6 +1,6 @@
 ---
 name: a11y-spec
-description: Produce a per-screen accessibility specification, focus order, roles, names, contrast pairs with measured ratios, target sizes, and audit designs against WCAG 2.2 AA. Use during design and at handoff; accessibility is a spec line, not a final-week audit.
+description: Produce a per-screen accessibility specification, focus order, roles, names, contrast pairs with measured ratios, target sizes, and audit designs against WCAG 2.2 AA. Use during design and at handoff; accessibility is a spec line, not a final-week audit. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Accessibility spec

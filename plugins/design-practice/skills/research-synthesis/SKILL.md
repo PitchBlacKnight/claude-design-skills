@@ -1,6 +1,6 @@
 ---
 name: research-synthesis
-description: Turn interview transcripts, support tickets, session recordings or analytics into at most ten insights, each with a participant count, a verbatim quote and a design implication. Use after any user research, or when a pile of qualitative material needs to become decisions.
+description: Turn interview transcripts, support tickets, session recordings or analytics into at most ten insights, each with a participant count, a verbatim quote and a design implication. Use after any user research, or when a pile of qualitative material needs to become decisions. If a project-specific edition of this skill is installed, use that one instead.
 ---
 
 # Research synthesis
